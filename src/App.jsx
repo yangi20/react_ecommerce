@@ -157,17 +157,17 @@ function App() {
       
       </nav>
 
-<section className='pt-30 mx-20 grid grid-cols-3 gap-5'>
+<section className='pt-45 xm:pt-30 sm:pt-30 md:pt-40 lg:pt-40 xl:pt-30 mx-20 grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-5'>
 {product.map((data) => (
   <div className=''>
-    <div className='flex flex-col justify-center gap-2 p-3 border border-gray-300 rounded-2xl'>
-      <img src={data.image} alt="" className='h-80 rounded-2xl'/>
-      <h1 className='text-xl font-semibold'>{data.title}</h1>
+    <div className='flex flex-wrap flex-col justify-center gap-2 p-3 border border-gray-300 rounded-2xl'>
+      <img src={data.image} alt="" className='w-auto w-max-sm h-auto lg:h-80 md:h-70 rounded-2xl'/>
+      <h1 className='text-xl sm:text-md md:text-md lg:text-xl  font-semibold'>{data.title}</h1>
       <div>
       <span>{data.description}</span>
-      <span className='pl-10'>{data.rating}</span>
+      <span className='flex flex-wrap'>{data.rating}</span>
       </div>
-      <div className='flex gap-2'>
+      <div className='flex flex-wrap gap-2'>
         <p class="text-xs font-normal sm:text-sm md:text-base">${data.price}</p>
         <del class="mt-px text-xs font-semibold text-gray-600 sm:text-sm"> ${data.previousprice} </del>
       </div>
